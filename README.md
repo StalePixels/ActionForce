@@ -8,6 +8,16 @@ Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 You need the original game as `Action Force.dsk`, the +3 disk. The program reads its levels, pictures, texts and tune from that file, and has none of them itself.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Action Force Enhancer](https://spun.nextbestnetwork.com/catalogue/mhan2u). On a Next with SPUN:
+
+```
+.spun get mhan2u
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/mhan2u/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/action_force](https://www.stalepixels.com/dev/spooge/action_force/).
+
 ## Play
 
 Put `ActionForce.nex` in a folder on the SD card and start it from the NextZXOS Browser. If `Action Force.dsk` is not in the same folder, the program downloads it once, over WiFi.
